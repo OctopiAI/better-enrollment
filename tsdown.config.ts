@@ -5,5 +5,5 @@ export default defineConfig({
   format: ["esm"],
   dts: true,
   clean: true,
-  external: ["better-auth", "zod"]
+  deps: { neverBundle: ["better-auth", "zod"] }
 });

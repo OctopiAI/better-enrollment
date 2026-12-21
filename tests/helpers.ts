@@ -39,7 +39,7 @@ export async function createTestAuth(config?: {
   const options = {
     baseURL: "http://localhost:3000",
     secret: "test-secret-key-for-vitest-only-1234567890",
-    database: new Database(":memory:"),
+    database: new Database(":memory:") as Database.Database,
     emailAndPassword: { enabled: true, disableSignUp: true },
     plugins: [
       ...(config?.withoutAdmin ? [] : [admin()]),
